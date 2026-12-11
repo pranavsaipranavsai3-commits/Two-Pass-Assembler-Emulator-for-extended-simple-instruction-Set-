@@ -1,6 +1,6 @@
-=====================================================================
+
 Two-Pass Assembler & Emulator for the Extended SIMPLE Instruction Set
-=====================================================================
+
 
 A two-pass assembler (assembler.cpp) and an emulator (emu.cpp) written in C++ for the SIMPLEX instruction set (19 instructions plus the data and SET directives). A bubble sort program (bubblesort.asm) is included as a working example.
 
